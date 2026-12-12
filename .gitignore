@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+logs/
+deployment/
+deployment.zip
+.env
+.DS_Store
+
+# Node
+node_modules/
+.next/
+.env.local
+.env*.local
+tsconfig.tsbuildinfo
+
+# Data
+api/data/jobs.json
+api/data/*.tmp
+
+# OS
+.DS_Store

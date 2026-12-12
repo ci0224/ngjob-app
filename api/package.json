@@ -1,0 +1,19 @@
+{
+  "name": "ngjob-api",
+  "version": "1.0.0",
+  "description": "GraphQL API for NG Job postings",
+  "license": "MIT",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.788.0",
+    "@aws-sdk/lib-dynamodb": "^3.789.0",
+    "dotenv": "^16.5.0",
+    "graphql": "^16.10.0",
+    "graphql-yoga": "^5.13.4"
+  }
+}
